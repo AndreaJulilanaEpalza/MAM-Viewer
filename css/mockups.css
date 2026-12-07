@@ -1,0 +1,312 @@
+/* ==========================================================================
+   MultiMAM — 8-View GTA IV / VI Mockup Gallery Stylesheet
+   ========================================================================== */
+
+.mockups-page {
+  min-height: 100vh;
+  background: var(--bg-void);
+  color: var(--text-primary);
+  padding-bottom: 64px;
+}
+
+.mockups-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 28px;
+  background: var(--bg-glass);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid var(--accent-magenta);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.mockups-header-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.mockups-header-title {
+  margin: 0;
+  font-family: var(--font-gta);
+  font-size: 26px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 0 #000;
+  line-height: 1;
+}
+
+.mockups-header-title span {
+  color: var(--red-neon);
+  text-shadow: 0 0 14px rgba(255, 30, 56, 0.6);
+}
+
+.mockups-header-sub {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.mockups-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-tabs {
+  display: inline-flex;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-crimson);
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  padding: 3px 6px;
+  gap: 4px;
+}
+
+.filter-tab {
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+  cursor: pointer;
+  transition: all 0.18s;
+}
+
+.filter-tab:hover {
+  color: var(--text-primary);
+}
+
+.filter-tab.active {
+  background: var(--grad-yimmit);
+  color: #fff;
+  box-shadow: var(--glow-soft);
+}
+
+.mockups-container {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 26px 28px 0;
+}
+
+/* Test Credentials Banner */
+.creds-banner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.cred-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg-card-grad);
+  border: 1px solid var(--border-crimson);
+  clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+  box-shadow: var(--glow-soft);
+}
+
+.cred-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--accent-magenta);
+  box-shadow: var(--glow-soft);
+  flex-shrink: 0;
+}
+
+.cred-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.cred-role-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-magenta);
+  margin-bottom: 3px;
+}
+
+.cred-name {
+  font-family: var(--font-gta);
+  font-size: 22px;
+  letter-spacing: 0.05em;
+  color: var(--text-primary);
+  line-height: 1.05;
+}
+
+.cred-meta {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.cred-launch-btn {
+  padding: 9px 16px;
+  clip-path: polygon(8px 0, 100% 0, calc(100% - 8px) 100%, 0 100%);
+  background: var(--grad-yimmit);
+  border: none;
+  color: #fff;
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: var(--glow-soft);
+  transition: all 0.18s;
+}
+
+.cred-launch-btn:hover {
+  box-shadow: var(--glow-neon);
+  filter: brightness(1.08);
+}
+
+/* Mockup Cards Grid */
+.mockups-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(560px, 1fr));
+  gap: 26px;
+}
+
+@media (max-width: 660px) {
+  .mockups-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mockup-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-crimson);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.25);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.mockup-card:hover {
+  border-color: var(--accent-magenta);
+  box-shadow: var(--glow-neon);
+}
+
+.mockup-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 18px;
+  background: var(--bg-panel-header);
+  border-bottom: 1px solid var(--border-crimson);
+}
+
+.mockup-card-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  clip-path: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%);
+  background: var(--grad-yimmit);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.mockup-card-titles {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mockup-card-title {
+  margin: 0;
+  font-family: var(--font-gta);
+  font-size: 19px;
+  letter-spacing: 0.04em;
+  color: var(--text-primary);
+}
+
+.mockup-card-ref {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.mockup-open-link {
+  padding: 6px 13px;
+  clip-path: polygon(7px 0, 100% 0, calc(100% - 7px) 100%, 0 100%);
+  background: rgba(229, 9, 20, 0.14);
+  border: 1px solid var(--border-crimson-strong);
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 11.5px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.16s;
+}
+
+.mockup-open-link:hover {
+  background: var(--grad-yimmit);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: var(--glow-soft);
+}
+
+.mockup-viewport-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--bg-void);
+  overflow: hidden;
+}
+
+.mockup-viewport-scaler {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1440px;
+  height: 810px;
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.mockup-card-foot {
+  padding: 10px 18px;
+  background: var(--bg-footer);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.profile-badge {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  padding: 2px 9px;
+  clip-path: polygon(5px 0, 100% 0, calc(100% - 5px) 100%, 0 100%);
+  border: 1px solid var(--border-crimson);
+  color: var(--accent-magenta);
+  background: rgba(229, 9, 20, 0.1);
+}

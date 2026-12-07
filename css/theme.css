@@ -1,0 +1,172 @@
+/* ==========================================================================
+   MultiMAM — stylegta.png (Login) + stylegta2.png (Neon City Dashboard) Palette
+   Primary Red (#E50914) + Midnight Navy-Plum (#060916) + Gold (#FACC15) + Cyan (#18D8D8)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;600;700&family=Oxanium:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Deep Midnight Navy / Plum-Obsidian Surfaces (stylegta + stylegta2) */
+  --bg-void: #050814;
+  --bg-obsidian: #090d1c;
+  --bg-surface: #0b1124;
+  --bg-surface-elevated: #111832;
+  --bg-panel-header: #0d1329;
+  --bg-row-even: rgba(255, 255, 255, 0.022);
+  --bg-row-hover: rgba(229, 9, 20, 0.14);
+  --bg-input: #eceaf0;
+  --bg-table-head: #110b1c;
+  --bg-footer: #080c1a;
+  --bg-drawer: #0a0f20;
+  --bg-glass: rgba(11, 15, 32, 0.88);
+  --bg-login-card: rgba(196, 194, 204, 0.72);
+  --bg-card-grad: linear-gradient(145deg, rgba(16, 22, 46, 0.94) 0%, rgba(10, 12, 26, 0.97) 100%);
+  --bg-challenge-grad: linear-gradient(155deg, rgba(22, 16, 40, 0.94) 0%, rgba(10, 12, 26, 0.98) 100%);
+  --dot-color: rgba(255, 255, 255, 0.06);
+
+  /* Core Crimson Red + Warm Amber/Gold + Neon Cyan */
+  --red-neon: #ff1728;
+  --accent-magenta: #e50914;
+  --accent-orange: #ff6a2b;
+  --accent-cyan: #18d8d8;
+  --accent-gold: #facc15;
+  --red-hot: #ff2e43;
+  --red-primary: #d90918;
+  --red-crimson: #960412;
+  --red-dark: #4f0209;
+
+  --grad-yimmit: linear-gradient(95deg, #c90414 0%, #ff1728 52%, #ff6a2b 100%);
+  --grad-btn-left: linear-gradient(95deg, #c90414 0%, #e50942 100%);
+  --grad-btn-right: linear-gradient(95deg, #e50914 0%, #ff6a2b 100%);
+  --grad-mission-bar: linear-gradient(90deg, #18d8d8 0%, #e50914 68%, #ff6a2b 100%);
+  --grad-crimson-bar: linear-gradient(90deg, rgba(229, 9, 20, 0.34) 0%, rgba(24, 216, 216, 0.14) 100%);
+  --grad-sidebar: linear-gradient(180deg, #0b1024 0%, #070a18 100%);
+  --grad-topbar: linear-gradient(90deg, #060916 0%, #190920 50%, #060916 100%);
+
+  /* Semantic Trading Colors */
+  --hud-cash: #18d8d8;
+  --profit-green: #1ae59b;
+  --loss-red: #ff3b52;
+  --hud-gold: #facc15;
+
+  /* Text */
+  --text-primary: #f5f7fc;
+  --text-secondary: #9aa6c4;
+  --text-muted: #657294;
+  --text-card-dark: #221f26;
+
+  /* Borders & Glows */
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-crimson: rgba(229, 9, 20, 0.38);
+  --border-cyan: rgba(24, 216, 216, 0.34);
+  --border-crimson-strong: rgba(255, 30, 45, 0.72);
+  --glow-neon: 0 0 24px rgba(229, 9, 20, 0.48), 0 0 42px rgba(255, 106, 43, 0.22);
+  --glow-soft: 0 0 14px rgba(229, 9, 20, 0.3);
+
+  /* Typography */
+  --font-gta: 'Oxanium', 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Oxanium', 'Plus Jakarta Sans', sans-serif;
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --topbar-height: 58px;
+  --sidebar-width: 244px;
+  --drawer-width: 282px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+}
+
+/* ==========================================================================
+   LIGHT MODE — Crisp Studio Surfaces with stylegta/stylegta2 Accents
+   ========================================================================== */
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-void: #f3f5fa;
+  --bg-obsidian: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #f5f7fc;
+  --bg-panel-header: #121730;
+  --bg-row-even: rgba(12, 18, 42, 0.025);
+  --bg-row-hover: rgba(229, 9, 20, 0.07);
+  --bg-input: #f4f5f9;
+  --bg-table-head: #edf0f8;
+  --bg-footer: #f5f6fb;
+  --bg-drawer: #fafbfe;
+  --bg-glass: rgba(255, 255, 255, 0.94);
+  --bg-login-card: rgba(255, 255, 255, 0.95);
+  --bg-card-grad: linear-gradient(145deg, #ffffff 0%, #fff4f5 100%);
+  --bg-challenge-grad: linear-gradient(155deg, #ffffff 0%, #fff6f1 100%);
+  --dot-color: rgba(12, 18, 42, 0.06);
+
+  --red-neon: #d90918;
+  --accent-magenta: #c90414;
+  --accent-orange: #ff6a2b;
+  --accent-cyan: #0891b2;
+  --accent-gold: #d97706;
+  --red-hot: #d90918;
+  --red-primary: #b80614;
+  --red-crimson: #8a040f;
+  --red-dark: #4f0209;
+
+  --grad-yimmit: linear-gradient(95deg, #a80412 0%, #e50914 52%, #ff6a2b 100%);
+  --grad-btn-left: linear-gradient(95deg, #b80619 0%, #e50942 100%);
+  --grad-btn-right: linear-gradient(95deg, #e50914 0%, #ff6a2b 100%);
+  --grad-mission-bar: linear-gradient(90deg, #06b6d4 0%, #e50914 68%, #ff6a2b 100%);
+  --grad-crimson-bar: linear-gradient(90deg, rgba(201, 4, 20, 0.16) 0%, rgba(8, 145, 178, 0.12) 100%);
+  --grad-sidebar: linear-gradient(180deg, #0d1329 0%, #070b1a 100%);
+  --grad-topbar: linear-gradient(90deg, #080c1c 0%, #1d0921 50%, #080c1c 100%);
+
+  --hud-cash: #0891b2;
+  --profit-green: #059669;
+  --loss-red: #dc2626;
+  --hud-gold: #d97706;
+
+  --text-primary: #11162b;
+  --text-secondary: #4c5573;
+  --text-muted: #76809e;
+  --text-card-dark: #11162b;
+
+  --border-subtle: rgba(17, 22, 43, 0.12);
+  --border-crimson: rgba(201, 4, 20, 0.28);
+  --border-cyan: rgba(8, 145, 178, 0.28);
+  --border-crimson-strong: rgba(201, 4, 20, 0.62);
+  --glow-neon: 0 14px 32px rgba(201, 4, 20, 0.2), 0 6px 18px rgba(255, 106, 43, 0.14);
+  --glow-soft: 0 6px 18px rgba(201, 4, 20, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: var(--bg-void); }
+::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--accent-magenta), var(--accent-orange)); border-radius: 99px; }
+
+.num, td.num, .ticker-value { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.gradient-text { background: var(--grad-yimmit); -webkit-background-clip: text; background-clip: text; color: transparent; }
